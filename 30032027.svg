@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 455 250'>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#9C27B0" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  
+  <!-- Main card with curved top - fills full width -->
+  <path d="M5 18 
+           Q5 5 18 5 
+           L437 5 
+           Q450 5 450 18 
+           L450 232 
+           Q450 245 437 245 
+           L18 245 
+           Q5 245 5 232 Z" 
+        fill="#FFFFFF"
+        stroke="#9C27B0"
+        stroke-width="5"
+        filter="url(#shadow)"/>
+  
+  <!-- Purple header band -->
+  <path d="M5 18 
+           Q5 5 18 5 
+           L437 5 
+           Q450 5 450 18 
+           L450 60 
+           L5 60 Z" 
+        fill="#9C27B0"/>
+  
+  <!-- Day of week -->
+  <text x="227" y="40" 
+        text-anchor="middle" 
+        font-size="24" 
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" 
+        fill="#FFFFFF" 
+        font-weight="600"
+        letter-spacing="3">TUESDAY</text>
+  
+  <!-- Date number -->
+  <text x="227" y="162" 
+        text-anchor="middle" 
+        font-size="95" 
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" 
+        fill="#9C27B0" 
+        font-weight="700">30</text>
+  
+  <!-- Month name -->
+  <text x="227" y="225" 
+        text-anchor="middle" 
+        font-size="23" 
+        font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" 
+        fill="#BA68C8" 
+        font-weight="700"
+        letter-spacing="4">MARCH</text>
+</svg>
